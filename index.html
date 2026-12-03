@@ -4,893 +4,267 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<!-- GOOGLE SEARCH CONSOLE VERIFICATION -->
+<meta name="theme-color" content="#101010">
 <meta name="google-site-verification" content="L78btOyhUxKDEd8NeEgvkfHkNK1_WmHz39LeXgQj18k">
-
-<title>Wasif General Store | Premium Shopping Experience</title>
-<meta name="description" content="Shop groceries, snacks, beverages and household products at Wasif General Store.">
-
-<script src="https://cdn.tailwindcss.com"></script>
-<script src="https://unpkg.com/lucide@latest"></script>
-<script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-<script>
-tailwind.config = {
-  theme: {
-    extend: {
-      fontFamily: {
-        sans: ['Inter', 'sans-serif'],
-        jakarta: ['Plus Jakarta Sans', 'sans-serif']
-      }
-    }
-  }
-}
-</script>
-
+<title>WASIF SHAH FITNESS | Gym Management</title>
 <style>
-:root {
-  --bg:#07130f;
-  --panel:#10221b;
-  --panel2:#142a21;
-  --text:#f4f8f5;
-  --muted:#9db2a6;
-  --gold:#d8b56d;
-  --green:#28a879;
-  --border:rgba(255,255,255,.09);
-}
-body.light {
-  --bg:#f4f7f4;
-  --panel:#ffffff;
-  --panel2:#edf3ef;
-  --text:#14251c;
-  --muted:#63766b;
-  --border:rgba(0,0,0,.09);
-}
-* { box-sizing:border-box; }
-body {
-  background:var(--bg);
-  color:var(--text);
-  font-family:Inter,sans-serif;
-  transition:background .3s,color .3s;
-}
-.panel {
-  background:var(--panel);
-  border:1px solid var(--border);
-  border-radius:20px;
-}
-.panel2 { background:var(--panel2); }
-.muted { color:var(--muted); }
-.gold { color:var(--gold); }
-.gold-bg { background:linear-gradient(135deg,#e6c987,#b58b3c); color:#172016; }
-.green-bg { background:linear-gradient(135deg,#2bc58c,#147653); color:white; }
-.btn {
-  border-radius:12px;
-  padding:10px 15px;
-  font-weight:700;
-  transition:.2s;
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:8px;
-}
-.btn:hover { transform:translateY(-2px); filter:brightness(1.08); }
-.btn-gold { background:linear-gradient(135deg,#e6c987,#b58b3c);color:#172016; }
-.btn-green { background:#16845d;color:white; }
-.btn-soft { background:var(--panel2);border:1px solid var(--border); }
-.input {
-  width:100%;
-  background:var(--panel2);
-  color:var(--text);
-  border:1px solid var(--border);
-  border-radius:11px;
-  padding:12px 13px;
-  outline:none;
-}
-.input:focus { border-color:#d8b56d; box-shadow:0 0 0 3px #d8b56d20; }
-select option { background:#10221b;color:white; }
-.card-product {
-  transition:transform .25s,border-color .25s;
-  overflow:hidden;
-}
-.card-product:hover { transform:translateY(-5px);border-color:#d8b56d66; }
-.product-image { height:155px;width:100%;object-fit:cover;background:var(--panel2); }
-.badge { border-radius:30px;padding:5px 9px;font-size:11px;font-weight:800; }
-.fade { animation:fade .25s ease; }
-@keyframes fade { from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)} }
-.drawer {
-  position:fixed;inset:0;z-index:80;background:#0009;
-  display:none;justify-content:flex-end;
-}
-.drawer.open { display:flex; }
-.drawer-content {
-  width:min(440px,100%);height:100%;overflow-y:auto;
-  background:var(--panel);padding:22px;
-  animation:slide .25s ease;
-}
-@keyframes slide { from{transform:translateX(100%)}to{transform:translateX(0)} }
-.modal {
-  position:fixed;inset:0;z-index:100;background:#000b;
-  display:none;align-items:center;justify-content:center;padding:15px;
-}
-.modal.open { display:flex; }
-.modal-box {
-  background:var(--panel);border:1px solid var(--border);
-  border-radius:22px;width:min(550px,100%);max-height:90vh;
-  overflow-y:auto;padding:22px;animation:fade .25s ease;
-}
-.nav-btn {
-  padding:10px 13px;border-radius:11px;font-weight:700;
-  color:var(--muted);white-space:nowrap;
-}
-.nav-btn.active { background:var(--panel2);color:var(--gold); }
-table { width:100%;border-collapse:collapse; }
-th,td { padding:13px 10px;text-align:left;border-bottom:1px solid var(--border);font-size:13px; }
-th { color:var(--muted);font-size:11px;text-transform:uppercase; }
-.toast {
-  position:fixed;z-index:200;bottom:22px;left:50%;
-  transform:translateX(-50%);background:#173c2d;color:white;
-  padding:13px 20px;border-radius:12px;box-shadow:0 10px 40px #0005;
-  display:none;font-weight:700;
-}
-.toast.show { display:block;animation:fade .2s; }
-#barcodeVideo { width:100%;border-radius:14px;background:#000; }
-@media print {
-  body * { visibility:hidden!important; }
-  #receiptPrint,#receiptPrint * { visibility:visible!important; }
-  #receiptPrint { position:absolute;left:0;top:0;width:100%;background:white;color:black;padding:25px; }
-  .no-print { display:none!important; }
-}
+:root{--bg:#0b0c0e;--panel:#15171a;--panel2:#1c1f23;--text:#f5f5f5;--muted:#a4a8ad;--gold:#d7b56d;--line:#30343a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#0b0c0e;z-index:5}
+.brand{font-weight:900;letter-spacing:1px}.brand span{color:var(--gold)}
+.wrap{max-width:1100px;margin:auto;padding:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.btn{border:1px solid var(--line);background:var(--panel2);color:white;padding:10px 14px;border-radius:9px}
+.gold{background:var(--gold);color:#111;border-color:var(--gold);font-weight:bold}
+.danger{color:#ff9999}
+.muted{color:var(--muted)}.small{font-size:12px}
+.hidden{display:none!important}
+.login{max-width:430px;margin:8vh auto}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+label{font-size:12px;color:var(--muted)}
+input,select,textarea{width:100%;background:#0e1012;color:white;border:1px solid var(--line);border-radius:8px;padding:11px}
+textarea{min-height:75px}
+.formgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:16px}
+.stat strong{display:block;font-size:25px;margin-top:7px}
+.tabs,.actions{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tab.active{background:var(--gold);color:#111}
+table{width:100%;border-collapse:collapse;min-width:600px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);font-size:13px}
+th{color:var(--gold)}
+.tablewrap{overflow:auto}
+.pill{font-size:11px;padding:4px 8px;border-radius:20px;background:#333}
+.good{background:#163426;color:#8be0b1}
+.bad{background:#421f1f;color:#ffaaaa}
+.notice{padding:12px;background:#282315;border:1px solid #725f36;border-radius:9px;margin-bottom:14px;color:#ead7a8}
+.avatar{width:75px;height:75px;object-fit:cover;border-radius:50%;border:2px solid var(--gold)}
+.profilehead{display:flex;gap:15px;align-items:center}
+hr{border-color:var(--line)}
+@media(max-width:600px){.wrap{padding:10px}.card{padding:12px}.top{padding:12px}}
+@media print{body{background:white;color:black}.top,.tabs,.no-print,button{display:none!important}.card{background:white;color:black}.muted{color:#444}th{color:black}}
 </style>
 </head>
-
 <body>
-<div id="toast" class="toast"></div>
-
-<!-- HEADER -->
-<header class="sticky top-0 z-50 backdrop-blur-xl border-b" style="background:color-mix(in srgb,var(--bg) 88%,transparent);border-color:var(--border)">
-  <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
-    <div class="flex items-center gap-3 min-w-0">
-      <div class="w-11 h-11 rounded-2xl gold-bg flex items-center justify-center font-black text-xl">W</div>
-      <div class="min-w-0">
-        <div class="font-extrabold font-jakarta tracking-tight text-sm sm:text-base">WASIF <span class="gold">GENERAL STORE</span></div>
-        <div class="text-[10px] muted tracking-[2px]">PREMIUM SHOPPING EXPERIENCE</div>
-      </div>
-    </div>
-
-    <div class="hidden lg:flex items-center gap-2">
-      <button onclick="setMode('client')" id="clientModeBtn" class="nav-btn active">Client Mode</button>
-      <button onclick="requestAdmin()" id="adminModeBtn" class="nav-btn">Admin Mode</button>
-    </div>
-
-    <div class="flex items-center gap-2">
-      <select id="currency" onchange="renderAll()" class="input !w-auto !py-2 text-xs">
-        <option value="PKR">PKR</option>
-        <option value="USD">USD</option>
-        <option value="EUR">EUR</option>
-      </select>
-      <button onclick="toggleTheme()" class="btn btn-soft !p-2" title="Toggle theme"><i data-lucide="sun-moon"></i></button>
-      <button onclick="openCart()" class="btn btn-gold !p-2 relative" title="Shopping cart">
-        <i data-lucide="shopping-bag"></i>
-        <span id="cartCount" class="absolute -top-2 -right-2 bg-red-500 text-white rounded-full w-5 h-5 text-xs flex items-center justify-center">0</span>
-      </button>
-    </div>
-  </div>
-  <div class="lg:hidden flex justify-center gap-2 pb-3">
-    <button onclick="setMode('client')" id="clientModeBtnMobile" class="nav-btn active text-xs">Client Mode</button>
-    <button onclick="requestAdmin()" id="adminModeBtnMobile" class="nav-btn text-xs">Admin Mode</button>
-  </div>
+<header class="top">
+ <div><div class="brand">WASIF SHAH <span>FITNESS</span></div><div class="small muted">GYM MANAGEMENT SYSTEM</div></div>
+ <button id="logoutBtn" class="btn hidden" onclick="logout()">Logout</button>
 </header>
 
-<!-- CLIENT VIEW -->
-<main id="clientView" class="max-w-7xl mx-auto px-4 py-6 fade">
-  <section class="relative overflow-hidden rounded-[28px] p-7 md:p-12 mb-7"
-    style="background:radial-gradient(circle at 80% 20%,#277c594d,transparent 35%),linear-gradient(120deg,#10251b,#07130f 75%);border:1px solid #d8b56d33">
-    <div class="relative z-10 max-w-xl">
-      <div class="badge gold-bg inline-block mb-4">✦ YOUR NEIGHBOURHOOD STORE</div>
-      <h1 class="font-jakarta text-3xl md:text-5xl font-extrabold leading-tight">Everyday Essentials.<br><span class="gold">Exceptional Value.</span></h1>
-      <p class="muted mt-4 leading-relaxed">Discover groceries, snacks, beverages and daily essentials at Wasif General Store.</p>
-      <div class="flex flex-wrap gap-3 mt-6">
-        <button onclick="document.getElementById('productSection').scrollIntoView({behavior:'smooth'})" class="btn btn-gold">Explore Products <i data-lucide="arrow-right" size="17"></i></button>
-        <button onclick="openBarcode()" class="btn btn-soft"><i data-lucide="scan-barcode" size="17"></i> Price Checker</button>
-      </div>
-    </div>
-    <div class="absolute right-5 bottom-0 text-[150px] md:text-[230px] opacity-[.08] select-none">✦</div>
-  </section>
+<main class="wrap">
 
-  <section class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-7">
-    <div class="panel p-4"><div class="muted text-xs">Shopping Made Easy</div><div class="font-bold mt-2">Easy Ordering</div></div>
-    <div class="panel p-4"><div class="muted text-xs">Product Selection</div><div class="font-bold mt-2">Daily Essentials</div></div>
-    <div class="panel p-4"><div class="muted text-xs">Order Support</div><div class="font-bold mt-2">WhatsApp Orders</div></div>
-    <div class="panel p-4"><div class="muted text-xs">Store Experience</div><div class="font-bold mt-2 gold">Wasif Quality</div></div>
-  </section>
+<section id="setup" class="login card hidden">
+ <h2>Create Admin PIN</h2>
+ <div class="field"><label>New PIN (4–12 digits)</label><input id="setupPin" type="password" inputmode="numeric"></div>
+ <div class="field"><label>Confirm PIN</label><input id="setupPin2" type="password" inputmode="numeric"></div>
+ <button class="btn gold" onclick="createAdmin()">Create PIN</button>
+</section>
 
-  <section id="productSection">
-    <div class="flex flex-wrap justify-between items-end gap-3 mb-5">
-      <div><div class="gold text-xs font-bold tracking-widest">OUR COLLECTION</div><h2 class="text-2xl font-extrabold font-jakarta mt-1">Explore Products</h2></div>
-      <div class="flex gap-2">
-        <button onclick="openBarcode()" class="btn btn-soft text-xs"><i data-lucide="scan-line" size="16"></i> Scan Barcode</button>
-      </div>
-    </div>
+<section id="login" class="login card hidden">
+ <h2>Admin Login</h2>
+ <div class="field"><label>Admin PIN</label><input id="loginPin" type="password" inputmode="numeric"></div>
+ <button class="btn gold" onclick="adminLogin()">Login</button>
+ <p id="loginError" class="small"></p>
+ <button class="btn" style="width:100%;margin-top:10px" onclick="showClientLogin()">Client Portal</button>
+</section>
 
-    <div class="flex flex-col md:flex-row gap-3 mb-4">
-      <div class="relative flex-1">
-        <i data-lucide="search" class="absolute left-3 top-3.5 muted" size="18"></i>
-        <input id="productSearch" class="input pl-10" placeholder="Search product name or barcode..." oninput="renderProducts()">
-      </div>
-      <select id="categoryFilter" class="input md:w-52" onchange="renderProducts()">
-        <option value="All">All Categories</option>
-        <option>Grocery</option><option>Snacks</option><option>Beverages</option>
-        <option>Household</option><option>Personal Care</option><option>Electronics</option>
-      </select>
-    </div>
-    <div id="categoryPills" class="flex gap-2 overflow-x-auto pb-3 mb-3"></div>
-    <div id="productGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4"></div>
-    <div id="emptyProducts" class="hidden text-center panel p-10 muted">No products found.</div>
-  </section>
+<section id="app" class="hidden">
+ <div class="notice"><b>Offline Demo:</b> Data is saved only in this browser. Download backups regularly. This is not a secure cloud database.</div>
 
-  <footer class="mt-12 panel p-6 text-center">
-    <div class="font-extrabold gold text-lg">WASIF GENERAL STORE</div>
-    <p class="muted text-sm mt-2">Thank you for shopping with us.</p>
-    <p class="muted text-xs mt-2">WhatsApp: 0346 2916891</p>
-    <p class="muted text-xs mt-3">© <span id="year"></span> Wasif General Store</p>
-  </footer>
+ <div class="stats">
+  <div class="card stat">Total Clients<strong id="statClients">0</strong></div>
+  <div class="card stat">Active Memberships<strong id="statActive">0</strong></div>
+  <div class="card stat">Fees Collected<strong id="statCollected">Rs 0</strong></div>
+  <div class="card stat">Outstanding<strong id="statDue">Rs 0</strong></div>
+ </div>
+
+ <nav class="tabs">
+  <button class="btn tab active" onclick="tab('clients',this)">Clients</button>
+  <button class="btn tab" onclick="tab('register',this)">Register Client</button>
+  <button class="btn tab" onclick="tab('payments',this)">Payments</button>
+  <button class="btn tab" onclick="tab('attendance',this)">Attendance</button>
+  <button class="btn tab" onclick="tab('backup',this)">Backup</button>
+ </nav>
+
+ <section id="pane-clients" class="card">
+  <h2>Client Records</h2>
+  <input id="search" placeholder="Search name, phone or R.N" oninput="renderClients()">
+  <div class="tablewrap">
+   <table>
+    <thead><tr><th>R.N</th><th>Name</th><th>Plan</th><th>Expiry</th><th>Balance</th><th>Status</th><th>Actions</th></tr></thead>
+    <tbody id="clientRows"></tbody>
+   </table>
+  </div>
+  <p id="emptyClients" class="muted small">No clients registered.</p>
+ </section>
+
+ <section id="pane-register" class="card hidden">
+  <h2 id="formTitle">Register New Client</h2>
+  <form id="clientForm" onsubmit="saveClient(event)">
+   <input type="hidden" id="editId">
+   <div class="formgrid">
+    <div class="field"><label>Full Name *</label><input id="name" required></div>
+    <div class="field"><label>Phone *</label><input id="phone" required></div>
+    <div class="field"><label>Client Private PIN *</label><input id="clientPin" required minlength="4" maxlength="12" inputmode="numeric"></div>
+    <div class="field"><label>Registration Date *</label><input id="regDate" type="date" required></div>
+    <div class="field"><label>Age</label><input id="age" type="number"></div>
+    <div class="field"><label>Gender</label><select id="gender"><option value="">Not specified</option><option>Male</option><option>Female</option></select></div>
+    <div class="field"><label>Height (cm)</label><input id="height" type="number"></div>
+    <div class="field"><label>Weight (kg)</label><input id="weight" type="number" step=".1"></div>
+    <div class="field"><label>Fitness Goal</label><select id="goal"><option>General Fitness</option><option>Muscle Building</option><option>Weight Management</option><option>Fat Loss</option><option>Strength Training</option></select></div>
+    <div class="field"><label>Membership Plan</label><select id="plan"><option>Monthly</option><option>3 Months</option><option>6 Months</option><option>Yearly</option></select></div>
+    <div class="field"><label>Membership Start *</label><input id="startDate" type="date" required></div>
+    <div class="field"><label>Membership Expiry *</label><input id="endDate" type="date" required></div>
+    <div class="field"><label>Total Fee (PKR) *</label><input id="fee" type="number" min="0" required></div>
+    <div class="field"><label>Initial Payment</label><input id="initialPaid" type="number" min="0" value="0"></div>
+    <div class="field"><label>Profile Photo</label><input id="photo" type="file" accept="image/*"></div>
+    <div class="field"><label>Emergency Contact</label><input id="emergency"></div>
+   </div>
+   <div class="field"><label>Admin Notes</label><textarea id="notes"></textarea></div>
+   <div class="actions"><button class="btn gold">Save Client</button><button type="button" class="btn" onclick="resetForm()">Clear</button></div>
+  </form>
+ </section>
+
+ <section id="pane-payments" class="card hidden">
+  <h2>Record Payment</h2>
+  <form onsubmit="addPayment(event)">
+   <div class="formgrid">
+    <div class="field"><label>Client</label><select id="payClient" required></select></div>
+    <div class="field"><label>Date</label><input id="payDate" type="date" required></div>
+    <div class="field"><label>Amount (PKR)</label><input id="payAmount" type="number" min="1" required></div>
+    <div class="field"><label>Method</label><select id="payMethod"><option>Cash</option><option>Bank Transfer</option><option>JazzCash</option><option>EasyPaisa</option><option>Other</option></select></div>
+   </div>
+   <button class="btn gold">Save Payment</button>
+  </form>
+  <h3>Payment History</h3><div id="paymentList" class="tablewrap"></div>
+ </section>
+
+ <section id="pane-attendance" class="card hidden">
+  <h2>Record Attendance</h2>
+  <form onsubmit="addAttendance(event)">
+   <div class="formgrid">
+    <div class="field"><label>Client</label><select id="attClient" required></select></div>
+    <div class="field"><label>Date</label><input id="attDate" type="date" required></div>
+    <div class="field"><label>Status</label><select id="attStatus"><option>Present</option><option>Absent</option><option>Late</option></select></div>
+   </div>
+   <button class="btn gold">Save Attendance</button>
+  </form>
+  <h3>Attendance History</h3><div id="attendanceList" class="tablewrap"></div>
+ </section>
+
+ <section id="pane-backup" class="card hidden">
+  <h2>Backup & Settings</h2>
+  <p class="muted">Download your records regularly. Restoring replaces current data.</p>
+  <div class="actions">
+   <button class="btn gold" onclick="downloadBackup()">Download JSON Backup</button>
+   <button class="btn" onclick="exportCSV()">Export CSV</button>
+   <label class="btn">Restore Backup<input type="file" accept="application/json" hidden onchange="restoreBackup(event)"></label>
+  </div>
+  <hr>
+  <h3>Change Admin PIN</h3>
+  <input id="newAdminPin" type="password" placeholder="New PIN">
+  <button class="btn" style="margin-top:8px" onclick="changeAdminPin()">Update PIN</button>
+  <hr>
+  <button class="btn danger" onclick="clearAll()">Delete All Demo Data</button>
+ </section>
+</section>
+
+<section id="clientLogin" class="login card hidden">
+ <h2>Client Portal</h2>
+ <div class="field"><label>Registration Number</label><input id="portalRn" placeholder="WSF-0001"></div>
+ <div class="field"><label>Private PIN</label><input id="portalPin" type="password" inputmode="numeric"></div>
+ <button class="btn gold" style="width:100%" onclick="clientLogin()">View My Profile</button>
+ <p id="portalError" class="small"></p>
+ <button class="btn" style="width:100%;margin-top:8px" onclick="showAdminLogin()">Back to Admin</button>
+</section>
+
+<section id="clientProfile" class="hidden">
+ <div class="actions no-print"><h2>My Gym Profile</h2><button class="btn" onclick="portalLogout()">Logout</button></div>
+ <div id="profileContent"></div>
+ <button class="btn gold no-print" onclick="window.print()">Print / Save PDF</button>
+</section>
+
 </main>
-
-<!-- ADMIN VIEW -->
-<main id="adminView" class="hidden max-w-7xl mx-auto px-4 py-6 fade">
-  <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-    <div><div class="gold text-xs tracking-widest font-bold">STORE MANAGEMENT</div><h1 class="text-3xl font-extrabold font-jakarta">Admin Dashboard</h1><p class="muted text-sm mt-1">Manage your store operations.</p></div>
-    <button onclick="logoutAdmin()" class="btn btn-soft"><i data-lucide="log-out" size="17"></i> Logout</button>
-  </div>
-
-  <div class="flex gap-2 overflow-x-auto mb-6 pb-2">
-    <button class="nav-btn active" data-tab="dashboard" onclick="showTab('dashboard',this)">Overview</button>
-    <button class="nav-btn" data-tab="inventory" onclick="showTab('inventory',this)">Inventory</button>
-    <button class="nav-btn" data-tab="scanner" onclick="showTab('scanner',this)">Barcode Tools</button>
-    <button class="nav-btn" data-tab="sales" onclick="showTab('sales',this)">Sales History</button>
-    <button class="nav-btn" data-tab="settings" onclick="showTab('settings',this)">Settings</button>
-  </div>
-
-  <!-- DASHBOARD -->
-  <section id="tab-dashboard" class="admin-tab">
-    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-      <div class="panel p-5"><div class="muted text-xs">Total Products</div><div id="metricProducts" class="text-3xl font-extrabold mt-2">0</div><div class="gold text-xs mt-2">Inventory items</div></div>
-      <div class="panel p-5"><div class="muted text-xs">Total Stock Value</div><div id="metricStock" class="text-2xl font-extrabold mt-2">0</div><div class="gold text-xs mt-2">Based on cost price</div></div>
-      <div class="panel p-5"><div class="muted text-xs">Out of Stock</div><div id="metricOut" class="text-3xl font-extrabold mt-2">0</div><div class="text-red-400 text-xs mt-2">Needs restocking</div></div>
-      <div class="panel p-5"><div class="muted text-xs">Today's Sales</div><div id="metricSales" class="text-2xl font-extrabold mt-2">0</div><div class="text-green-400 text-xs mt-2">Completed orders</div></div>
-    </div>
-    <div class="grid lg:grid-cols-2 gap-4">
-      <div class="panel p-5">
-        <h3 class="font-bold text-lg">Sales Performance</h3><p class="muted text-xs mb-4">Revenue from recent days</p>
-        <div id="salesChart" class="flex items-end gap-3 h-44 border-b border-l p-3"></div>
-      </div>
-      <div class="panel p-5">
-        <h3 class="font-bold text-lg mb-4">Inventory Alerts</h3>
-        <div id="inventoryAlerts" class="space-y-3"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- INVENTORY -->
-  <section id="tab-inventory" class="admin-tab hidden">
-    <div class="flex flex-wrap justify-between gap-3 mb-4">
-      <div><h2 class="text-xl font-bold">Product Inventory</h2><p class="muted text-xs mt-1">Add, update and manage store products.</p></div>
-      <button onclick="openProductForm()" class="btn btn-gold"><i data-lucide="plus" size="17"></i> Add Product</button>
-    </div>
-    <div class="flex flex-wrap gap-2 mb-4">
-      <input id="adminSearch" class="input flex-1 min-w-[180px]" placeholder="Search products..." oninput="renderInventory()">
-      <button onclick="exportJSON()" class="btn btn-soft text-xs">Export JSON</button>
-      <button onclick="exportCSV()" class="btn btn-soft text-xs">Export CSV</button>
-      <label class="btn btn-soft text-xs cursor-pointer">Import JSON <input type="file" accept=".json" hidden onchange="importJSON(event)"></label>
-    </div>
-    <div class="panel overflow-x-auto">
-      <table><thead><tr><th>Product</th><th>Barcode</th><th>Price</th><th>Cost</th><th>Stock</th><th>Actions</th></tr></thead><tbody id="inventoryTable"></tbody></table>
-    </div>
-  </section>
-
-  <!-- SCANNER -->
-  <section id="tab-scanner" class="admin-tab hidden">
-    <div class="grid md:grid-cols-2 gap-4">
-      <div class="panel p-5">
-        <h2 class="font-bold text-xl">Barcode Lookup</h2>
-        <p class="muted text-sm mt-1 mb-4">Enter or scan a product barcode.</p>
-        <input id="adminBarcodeInput" class="input mb-3" placeholder="Enter barcode number">
-        <button onclick="lookupAdminBarcode()" class="btn btn-gold w-full">Find Product</button>
-        <div id="barcodeResult" class="mt-4"></div>
-        <div class="divider"></div>
-        <button onclick="startCamera()" class="btn btn-green w-full mt-4"><i data-lucide="camera"></i> Start Camera Scanner</button>
-        <video id="barcodeVideo" class="hidden mt-3" autoplay playsinline></video>
-        <button onclick="stopCamera()" id="stopCameraBtn" class="hidden btn btn-soft w-full mt-2">Stop Camera</button>
-        <p class="muted text-xs mt-3">Camera scanning requires browser support and permission. Manual barcode entry is always available.</p>
-      </div>
-      <div class="panel p-5">
-        <h2 class="font-bold text-xl">Barcode Label Generator</h2>
-        <p class="muted text-sm mt-1 mb-4">Generate and print a barcode label.</p>
-        <input id="labelName" class="input mb-3" placeholder="Product name">
-        <input id="labelBarcode" class="input mb-3" placeholder="Barcode number">
-        <button onclick="generateLabel()" class="btn btn-gold w-full">Generate Barcode</button>
-        <div id="barcodeLabel" class="mt-4 bg-white rounded-xl p-4 text-center text-black hidden">
-          <div id="labelProductName" class="font-bold"></div>
-          <svg id="barcodeSvg" class="max-w-full mx-auto"></svg>
-          <button onclick="window.print()" class="btn btn-soft no-print mt-3">Print Label</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SALES -->
-  <section id="tab-sales" class="admin-tab hidden">
-    <div class="flex justify-between items-center mb-4">
-      <div><h2 class="text-xl font-bold">Sales History</h2><p class="muted text-xs">Completed customer orders.</p></div>
-      <button onclick="exportSales()" class="btn btn-soft text-xs">Export Sales</button>
-    </div>
-    <div class="panel overflow-x-auto">
-      <table><thead><tr><th>Order</th><th>Customer</th><th>Date</th><th>Total</th><th>Action</th></tr></thead><tbody id="salesTable"></tbody></table>
-    </div>
-  </section>
-
-  <!-- SETTINGS -->
-  <section id="tab-settings" class="admin-tab hidden">
-    <div class="grid md:grid-cols-2 gap-4">
-      <div class="panel p-5">
-        <h2 class="font-bold text-lg mb-4">Store Settings</h2>
-        <label class="text-xs muted">Store Name</label><input id="storeName" class="input mt-1 mb-3">
-        <label class="text-xs muted">WhatsApp Number (international digits)</label><input id="storePhone" class="input mt-1 mb-3">
-        <button onclick="saveStoreSettings()" class="btn btn-gold w-full">Save Store Settings</button>
-      </div>
-      <div class="panel p-5">
-        <h2 class="font-bold text-lg mb-4">Change Admin Password</h2>
-        <input id="oldPassword" type="password" class="input mb-3" placeholder="Current password">
-        <input id="newPassword" type="password" class="input mb-3" placeholder="New password">
-        <input id="confirmPassword" type="password" class="input mb-3" placeholder="Confirm new password">
-        <button onclick="changePassword()" class="btn btn-gold w-full">Update Password</button>
-        <p class="muted text-xs mt-3">Note: This static website does not provide server-level authentication.</p>
-      </div>
-      <div class="panel p-5">
-        <h2 class="font-bold text-lg mb-3">Backup & Restore</h2>
-        <p class="muted text-xs mb-4">Save your local store data or restore a previous backup.</p>
-        <button onclick="backupData()" class="btn btn-green w-full mb-2">Download Full Backup</button>
-        <label class="btn btn-soft w-full cursor-pointer">Restore Backup <input type="file" accept=".json" hidden onchange="restoreData(event)"></label>
-      </div>
-      <div class="panel p-5">
-        <h2 class="font-bold text-lg mb-3">Inventory Reset</h2>
-        <p class="muted text-xs mb-4">Reset products to the original sample inventory. This action cannot be undone.</p>
-        <button onclick="resetInventory()" class="btn w-full bg-red-600 text-white">Reset Inventory to Default</button>
-      </div>
-    </div>
-  </section>
-</main>
-
-<!-- CART DRAWER -->
-<div id="cartDrawer" class="drawer" onclick="if(event.target===this)closeCart()">
-  <div class="drawer-content">
-    <div class="flex justify-between items-center mb-5">
-      <div><h2 class="font-extrabold text-2xl">Your Cart</h2><p class="muted text-xs">Your shopping selection</p></div>
-      <button onclick="closeCart()" class="btn btn-soft !p-2"><i data-lucide="x"></i></button>
-    </div>
-    <div id="cartItems" class="space-y-3"></div>
-    <div class="border-t mt-5 pt-4" style="border-color:var(--border)">
-      <div class="flex justify-between muted text-sm mb-2"><span>Subtotal</span><span id="cartSubtotal">0</span></div>
-      <div class="flex justify-between muted text-sm mb-2"><span>Tax (0%)</span><span>0</span></div>
-      <div class="flex justify-between font-extrabold text-xl mt-4"><span>Total</span><span id="cartTotal" class="gold">0</span></div>
-      <button onclick="openCheckout()" class="btn btn-gold w-full mt-5">Proceed to Checkout <i data-lucide="arrow-right"></i></button>
-    </div>
-  </div>
-</div>
-
-<!-- LOGIN MODAL -->
-<div id="loginModal" class="modal">
-  <div class="modal-box max-w-sm">
-    <div class="text-center mb-5">
-      <div class="w-14 h-14 rounded-2xl gold-bg mx-auto flex items-center justify-center"><i data-lucide="shield-check" size="27"></i></div>
-      <h2 class="text-2xl font-extrabold mt-4">Admin Access</h2>
-      <p class="muted text-sm mt-1">Enter your store access password.</p>
-    </div>
-    <input id="loginPassword" type="password" class="input mb-3" placeholder="Admin password" onkeydown="if(event.key==='Enter')loginAdmin()">
-    <div id="loginError" class="hidden text-red-400 text-sm mb-3">Incorrect password. Please try again.</div>
-    <button onclick="loginAdmin()" class="btn btn-gold w-full">Unlock Dashboard</button>
-    <button onclick="closeLogin()" class="btn btn-soft w-full mt-2">Cancel</button>
-  </div>
-</div>
-
-<!-- PRODUCT MODAL -->
-<div id="productModal" class="modal">
-  <div class="modal-box">
-    <div class="flex justify-between items-center mb-4"><h2 id="productFormTitle" class="text-xl font-extrabold">Add Product</h2><button onclick="closeProductForm()" class="btn btn-soft !p-2"><i data-lucide="x"></i></button></div>
-    <input type="hidden" id="editProductId">
-    <div class="grid grid-cols-2 gap-3">
-      <div class="col-span-2"><label class="muted text-xs">Product Name *</label><input id="pName" class="input mt-1" placeholder="Product name"></div>
-      <div><label class="muted text-xs">Selling Price *</label><input id="pPrice" type="number" min="0" class="input mt-1"></div>
-      <div><label class="muted text-xs">Cost Price</label><input id="pCost" type="number" min="0" class="input mt-1"></div>
-      <div><label class="muted text-xs">Barcode</label><input id="pBarcode" class="input mt-1"></div>
-      <div><label class="muted text-xs">Stock Quantity</label><input id="pStock" type="number" min="0" class="input mt-1"></div>
-      <div><label class="muted text-xs">Category</label><select id="pCategory" class="input mt-1"><option>Grocery</option><option>Snacks</option><option>Beverages</option><option>Household</option><option>Personal Care</option><option>Electronics</option></select></div>
-      <div><label class="muted text-xs">Image URL</label><input id="pImage" class="input mt-1" placeholder="https://..."></div>
-    </div>
-    <button onclick="saveProduct()" class="btn btn-gold w-full mt-5">Save Product</button>
-  </div>
-</div>
-
-<!-- BARCODE MODAL -->
-<div id="barcodeModal" class="modal">
-  <div class="modal-box max-w-sm">
-    <div class="flex justify-between items-center mb-4"><h2 class="text-xl font-bold">Barcode Price Checker</h2><button onclick="closeBarcode()" class="btn btn-soft !p-2"><i data-lucide="x"></i></button></div>
-    <input id="clientBarcodeInput" class="input mb-3" placeholder="Type barcode number">
-    <button onclick="lookupClientBarcode()" class="btn btn-gold w-full">Check Product</button>
-    <div id="clientBarcodeResult" class="mt-4"></div>
-  </div>
-</div>
-
-<!-- CHECKOUT MODAL -->
-<div id="checkoutModal" class="modal">
-  <div class="modal-box">
-    <div class="flex justify-between items-center mb-4"><h2 class="text-xl font-extrabold">Checkout</h2><button onclick="closeCheckout()" class="btn btn-soft !p-2"><i data-lucide="x"></i></button></div>
-    <p class="muted text-sm mb-4">Enter your details to complete your order.</p>
-    <input id="customerName" class="input mb-3" placeholder="Your full name">
-    <input id="customerPhone" class="input mb-3" placeholder="Your phone number">
-    <textarea id="customerAddress" class="input mb-3" rows="3" placeholder="Delivery address"></textarea>
-    <div class="panel2 rounded-xl p-4 mb-4"><div class="flex justify-between font-bold"><span>Order Total</span><span id="checkoutTotal" class="gold">0</span></div></div>
-    <button onclick="completeOrder()" class="btn btn-green w-full"><i data-lucide="message-circle"></i> Complete Order & WhatsApp</button>
-  </div>
-</div>
-
-<!-- RECEIPT MODAL -->
-<div id="receiptModal" class="modal">
-  <div class="modal-box">
-    <div id="receiptPrint">
-      <div class="text-center border-b pb-4 mb-4">
-        <h2 class="text-2xl font-extrabold">WASIF GENERAL STORE</h2>
-        <p class="text-sm">Shopping Receipt</p>
-        <p id="receiptOrderId" class="text-xs mt-2"></p>
-        <p id="receiptDate" class="text-xs"></p>
-      </div>
-      <div id="receiptCustomer" class="text-sm mb-4"></div>
-      <div id="receiptLines"></div>
-      <div class="border-t mt-4 pt-3 text-right">
-        <div class="font-bold text-xl">TOTAL: <span id="receiptTotal"></span></div>
-      </div>
-      <div class="text-center text-xs mt-5">Thank you for shopping with us!</div>
-      <div class="text-center text-xs mt-1">WhatsApp: 0346 2916891</div>
-    </div>
-    <div class="flex gap-2 mt-5 no-print">
-      <button onclick="window.print()" class="btn btn-gold flex-1"><i data-lucide="printer"></i> Print Receipt</button>
-      <button onclick="closeReceipt()" class="btn btn-soft">Close</button>
-    </div>
-  </div>
-</div>
 
 <script>
-/* =========================
-   WASIF GENERAL STORE APP
-========================= */
-
-const $ = id => document.getElementById(id);
-const KEY = "wasif_general_store_v1";
-const RATES = {PKR:1,USD:0.00357,EUR:0.00328};
-const SYMBOLS = {PKR:"Rs",USD:"$",EUR:"€"};
-let adminPassword = localStorage.getItem("wgs_password") || "Wasif2244";
-let isAdmin = false;
-let cart = JSON.parse(localStorage.getItem("wgs_cart") || "[]");
-let cameraStream = null;
-let cameraLoop = null;
-
-const sampleProducts = [
- ["Sugar 1kg",170,155,120,"Grocery","100000000001","https://images.unsplash.com/photo-1581441363689-1f3c3c414635?w=500"],
- ["Rice 1kg",320,290,80,"Grocery","100000000002","https://images.unsplash.com/photo-1586201375761-83865001e31c?w=500"],
- ["Cooking Oil 1L",560,520,60,"Grocery","100000000003","https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=500"],
- ["Tea 190g",490,450,45,"Grocery","100000000004","https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500"],
- ["Flour 5kg",750,700,35,"Grocery","100000000005","https://images.unsplash.com/photo-1627485937980-221c88ac04f9?w=500"],
- ["Salt 800g",70,60,90,"Grocery","100000000006","https://images.unsplash.com/photo-1518110925495-5fe2fda0442d?w=500"],
- ["Potato Chips",100,75,40,"Snacks","100000000007","https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=500"],
- ["Chocolate Bar",150,120,50,"Snacks","100000000008","https://images.unsplash.com/photo-1511381939415-e44015466834?w=500"],
- ["Biscuits Pack",80,60,75,"Snacks","100000000009","https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=500"],
- ["Noodles",90,70,65,"Snacks","100000000010","https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500"],
- ["Cola 1.5L",180,155,30,"Beverages","100000000011","https://images.unsplash.com/photo-1554866585-cd94860890b7?w=500"],
- ["Mineral Water",80,55,100,"Beverages","100000000012","https://images.unsplash.com/photo-1564419320461-6870880221ad?w=500"],
- ["Juice 1L",250,210,25,"Beverages","100000000013","https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=500"],
- ["Energy Drink",220,180,20,"Beverages","100000000014","https://images.unsplash.com/photo-1622543925917-763c34d1a86e?w=500"],
- ["Dish Wash",190,160,30,"Household","100000000015","https://images.unsplash.com/photo-1585421514738-01798e348b17?w=500"],
- ["Laundry Powder",350,310,25,"Household","100000000016","https://images.unsplash.com/photo-1585421514738-01798e348b17?w=500"],
- ["Hand Wash",260,220,35,"Personal Care","100000000017","https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500"],
- ["Shampoo",480,420,20,"Personal Care","100000000018","https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500"],
- ["Toothpaste",210,175,40,"Personal Care","100000000019","https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=500"],
- ["LED Bulb",350,270,15,"Electronics","100000000020","https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500"],
- ["AA Batteries",180,140,18,"Electronics","100000000021","https://images.unsplash.com/photo-1619641805634-9b7e1b6d8e4f?w=500"],
- ["Tissue Box",160,125,28,"Household","100000000022","https://images.unsplash.com/photo-1583947215259-38e31be8751f?w=500"],
- ["Soap Bar",120,90,55,"Personal Care","100000000023","https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=500"],
- ["Coffee Jar",650,580,14,"Grocery","100000000024","https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=500"]
-].map((p,i)=>({id:"p"+(i+1),name:p[0],price:p[1],cost:p[2],stock:p[3],category:p[4],barcode:p[5],image:p[6]}));
-
-let data = loadData();
-
-function loadData(){
- try {
-  const saved=JSON.parse(localStorage.getItem(KEY));
-  if(saved && Array.isArray(saved.products)) return saved;
- } catch(e){}
- return {
-  products:sampleProducts,
-  sales:[],
-  storeName:"Wasif General Store",
-  phone:"923462916891",
-  tax:0
- };
+const KEY='wsf_browser_demo_v2';
+let db={adminPin:null,clients:[],payments:[],attendance:[],nextRn:1};
+const $=id=>document.getElementById(id);
+const today=()=>new Date().toISOString().slice(0,10);
+const money=n=>'Rs '+Number(n||0).toLocaleString('en-PK');
+const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function load(){try{let x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&Array.isArray(x.clients))db={...db,...x}}catch(e){alert('Saved data could not be read.')}}
+function save(){localStorage.setItem(KEY,JSON.stringify(db));renderAll()}
+function hideAll(){['setup','login','app','clientLogin','clientProfile'].forEach(x=>$(x).classList.add('hidden'))}
+function addMonths(date,n){let d=new Date(date+'T12:00:00');d.setMonth(d.getMonth()+n);return d.toISOString().slice(0,10)}
+function init(){load();$('regDate').value=today();$('startDate').value=today();$('endDate').value=addMonths(today(),1);$('payDate').value=today();$('attDate').value=today();hideAll();if(!db.adminPin)$('setup').classList.remove('hidden');else $('login').classList.remove('hidden')}
+function createAdmin(){let a=$('setupPin').value,b=$('setupPin2').value;if(!/^\d{4,12}$/.test(a)||a!==b)return alert('Enter matching PINs with 4–12 digits.');db.adminPin=a;save();hideAll();$('login').classList.remove('hidden');alert('Admin PIN created.')}
+function adminLogin(){if($('loginPin').value===db.adminPin){hideAll();$('app').classList.remove('hidden');$('logoutBtn').classList.remove('hidden');$('loginError').textContent='';renderAll()}else $('loginError').textContent='Incorrect PIN.'}
+function logout(){$('logoutBtn').classList.add('hidden');$('loginPin').value='';hideAll();$('login').classList.remove('hidden')}
+function showClientLogin(){hideAll();$('clientLogin').classList.remove('hidden')}
+function showAdminLogin(){hideAll();$('login').classList.remove('hidden')}
+function tab(name,el){document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));el.classList.add('active');['clients','register','payments','attendance','backup'].forEach(x=>$('pane-'+x).classList.toggle('hidden',x!==name));if(name==='register'&&!$('editId').value)resetForm()}
+function resetForm(){$('clientForm').reset();$('editId').value='';$('formTitle').textContent='Register New Client';$('regDate').value=today();$('startDate').value=today();$('endDate').value=addMonths(today(),1);$('initialPaid').value=0}
+function photoData(file){return new Promise((resolve,reject)=>{if(!file)return resolve('');if(file.size>1000000)return reject(Error('Please use a photo smaller than 1 MB.'));let r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(file)})}
+async function saveClient(e){
+ e.preventDefault();
+ let id=$('editId').value,old=db.clients.find(c=>c.id===id);
+ let pin=$('clientPin').value,fee=Number($('fee').value),initial=Number($('initialPaid').value);
+ if(!/^\d{4,12}$/.test(pin))return alert('Client PIN must have 4–12 digits.');
+ if(!old&&initial>fee)return alert('Initial payment cannot exceed total fee.');
+ let photo=old?.photo||'';
+ try{if($('photo').files[0])photo=await photoData($('photo').files[0])}catch(err){return alert(err.message)}
+ let c={id:id||String(Date.now())+Math.random(),rn:old?.rn||'WSF-'+String(db.nextRn++).padStart(4,'0'),name:$('name').value.trim(),phone:$('phone').value.trim(),pin,regDate:$('regDate').value,age:$('age').value,gender:$('gender').value,height:$('height').value,weight:$('weight').value,goal:$('goal').value,plan:$('plan').value,startDate:$('startDate').value,endDate:$('endDate').value,fee,photo,emergency:$('emergency').value,notes:$('notes').value};
+ if(old)db.clients[db.clients.findIndex(x=>x.id===id)]=c;
+ else{db.clients.push(c);if(initial>0)db.payments.push({id:String(Date.now()),clientId:c.id,receipt:'WSF-R-'+Date.now(),date:c.regDate,amount:initial,method:'Cash'})}
+ save();resetForm();tab('clients',document.querySelector('[onclick*="tab(\\'clients"]'));alert('Client saved. Registration Number: '+c.rn)
 }
-function saveData(){localStorage.setItem(KEY,JSON.stringify(data));}
-function toast(message){
- $("toast").textContent=message;
- $("toast").classList.add("show");
- setTimeout(()=>$("toast").classList.remove("show"),2600);
-}
-function money(value){
- const cur=$("currency").value;
- return SYMBOLS[cur]+" "+(Number(value)*RATES[cur]).toLocaleString("en-US",{maximumFractionDigits:2});
-}
-function safe(value){
- return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-}
-function persistCart(){
- localStorage.setItem("wgs_cart",JSON.stringify(cart));
-}
-function renderIcons(){
- if(window.lucide) lucide.createIcons();
-}
-function toggleTheme(){
- document.body.classList.toggle("light");
- localStorage.setItem("wgs_theme",document.body.classList.contains("light")?"light":"dark");
-}
-if(localStorage.getItem("wgs_theme")==="light") document.body.classList.add("light");
-
-function setMode(mode){
- if(mode==="admin" && !isAdmin){requestAdmin();return;}
- $("clientView").classList.toggle("hidden",mode!=="client");
- $("adminView").classList.toggle("hidden",mode!=="admin");
- ["clientModeBtn","clientModeBtnMobile"].forEach(id=>$(id).classList.toggle("active",mode==="client"));
- ["adminModeBtn","adminModeBtnMobile"].forEach(id=>$(id).classList.toggle("active",mode==="admin"));
- if(mode==="admin") renderDashboard();
- window.scrollTo({top:0,behavior:"smooth"});
-}
-function requestAdmin(){
- $("loginModal").classList.add("open");
- $("loginPassword").value="";
- $("loginError").classList.add("hidden");
- setTimeout(()=>$("loginPassword").focus(),100);
-}
-function closeLogin(){$("loginModal").classList.remove("open");}
-function loginAdmin(){
- if($("loginPassword").value===adminPassword){
-  isAdmin=true;closeLogin();setMode("admin");toast("Admin login successful");
- }else{
-  $("loginError").classList.remove("hidden");
-  $("loginPassword").classList.add("animate-pulse");
-  setTimeout(()=>$("loginPassword").classList.remove("animate-pulse"),500);
- }
-}
-function logoutAdmin(){isAdmin=false;setMode("client");toast("Logged out");}
-function showTab(tab,button){
- document.querySelectorAll(".admin-tab").forEach(x=>x.classList.add("hidden"));
- $("tab-"+tab).classList.remove("hidden");
- document.querySelectorAll("#adminView .nav-btn").forEach(x=>x.classList.remove("active"));
- button.classList.add("active");
- if(tab==="dashboard")renderDashboard();
- if(tab==="inventory")renderInventory();
- if(tab==="sales")renderSales();
+function paid(c){return db.payments.filter(p=>p.clientId===c.id).reduce((s,p)=>s+Number(p.amount),0)}
+function status(c){return c.startDate>today()?'Upcoming':c.endDate<today()?'Expired':'Active'}
+function renderClients(){
+ let q=($('search').value||'').toLowerCase(),arr=db.clients.filter(c=>(c.name+' '+c.rn+' '+c.phone).toLowerCase().includes(q));
+ $('clientRows').innerHTML=arr.map(c=>`<tr><td>${safe(c.rn)}</td><td>${safe(c.name)}<br><span class="muted small">${safe(c.phone)}</span></td><td>${safe(c.plan)}</td><td>${safe(c.endDate)}</td><td>${money(Math.max(0,c.fee-paid(c)))}</td><td><span class="pill ${status(c)==='Active'?'good':'bad'}">${status(c)}</span></td><td><button class="btn" onclick="viewAdmin('${c.id}')">View</button> <button class="btn" onclick="editClient('${c.id}')">Edit</button> <button class="btn danger" onclick="deleteClient('${c.id}')">Delete</button></td></tr>`).join('');
+ $('emptyClients').classList.toggle('hidden',arr.length>0)
 }
 function renderAll(){
- renderProducts();renderCart();if(isAdmin){renderDashboard();renderInventory();renderSales();}
- renderIcons();
+ $('statClients').textContent=db.clients.length;
+ $('statActive').textContent=db.clients.filter(c=>status(c)==='Active').length;
+ $('statCollected').textContent=money(db.payments.reduce((s,p)=>s+p.amount,0));
+ $('statDue').textContent=money(db.clients.reduce((s,c)=>s+Math.max(0,c.fee-paid(c)),0));
+ renderClients();
+ let opts=db.clients.map(c=>`<option value="${c.id}">${safe(c.rn)} — ${safe(c.name)}</option>`).join('');
+ $('payClient').innerHTML=opts;$('attClient').innerHTML=opts;
+ $('paymentList').innerHTML='<table><tr><th>Receipt</th><th>Client</th><th>Date</th><th>Amount</th><th>Method</th><th></th></tr>'+db.payments.slice().reverse().map(p=>{let c=db.clients.find(x=>x.id===p.clientId);return `<tr><td>${safe(p.receipt)}</td><td>${safe(c?.name||'Deleted')}</td><td>${safe(p.date)}</td><td>${money(p.amount)}</td><td>${safe(p.method)}</td><td><button class="btn" onclick="receipt('${p.id}')">Print</button></td></tr>`}).join('')+'</table>';
+ $('attendanceList').innerHTML='<table><tr><th>Client</th><th>Date</th><th>Status</th></tr>'+db.attendance.slice().reverse().map(a=>{let c=db.clients.find(x=>x.id===a.clientId);return `<tr><td>${safe(c?.name||'Deleted')}</td><td>${safe(a.date)}</td><td>${safe(a.status)}</td></tr>`}).join('')+'</table>'
 }
-
-/* CLIENT PRODUCTS */
-function renderProducts(){
- const search=($("productSearch").value||"").toLowerCase();
- const category=$("categoryFilter").value;
- const list=data.products.filter(p=>
-  (category==="All"||p.category===category) &&
-  (p.name.toLowerCase().includes(search)||String(p.barcode).includes(search))
- );
- $("productGrid").innerHTML=list.map(p=>`
- <article class="panel card-product">
-  <img class="product-image" src="${safe(p.image)}" alt="${safe(p.name)}" onerror="this.src='https://placehold.co/500x350/142a21/d8b56d?text=Wasif+Store'">
-  <div class="p-3">
-   <div class="flex justify-between items-center gap-1">
-    <span class="badge" style="background:var(--panel2);color:var(--gold)">${safe(p.category)}</span>
-    <span class="badge ${p.stock>10?'bg-green-900 text-green-300':'bg-red-900 text-red-300'}">${p.stock>10?'In Stock':p.stock>0?'Low Stock':'Out of Stock'}</span>
-   </div>
-   <h3 class="font-bold mt-3 text-sm min-h-10">${safe(p.name)}</h3>
-   <div class="text-[10px] muted mt-1">Barcode: ${safe(p.barcode||"N/A")}</div>
-   <div class="flex justify-between items-center mt-3 gap-2">
-    <span class="gold font-extrabold">${money(p.price)}</span>
-    <button onclick="addToCart('${p.id}')" ${p.stock<=0?'disabled':''} class="btn btn-gold !px-3 !py-2 text-xs disabled:opacity-40">Add <i data-lucide="plus" size="14"></i></button>
-   </div>
-  </div>
- </article>`).join("");
- $("emptyProducts").classList.toggle("hidden",list.length!==0);
- const cats=["All","Grocery","Snacks","Beverages","Household","Personal Care","Electronics"];
- $("categoryPills").innerHTML=cats.map(c=>`<button onclick="selectCategory('${c}')" class="badge ${$("categoryFilter").value===c?'gold-bg':'panel'} whitespace-nowrap">${c}</button>`).join("");
- renderIcons();
+function editClient(id){
+ let c=db.clients.find(x=>x.id===id);if(!c)return;
+ tab('register',document.querySelectorAll('.tab')[1]);$('editId').value=c.id;$('formTitle').textContent='Edit Client — '+c.rn;
+ ['name','phone','clientPin','regDate','age','gender','height','weight','goal','plan','startDate','endDate','fee','emergency','notes'].forEach(k=>$(k).value=c[k]??'');
+ $('initialPaid').value=0
 }
-function selectCategory(c){$("categoryFilter").value=c;renderProducts();}
-function addToCart(id){
- const p=data.products.find(x=>x.id===id);
- if(!p||p.stock<=0)return toast("Product is out of stock");
- const item=cart.find(x=>x.id===id);
- if(item){if(item.qty>=p.stock)return toast("Not enough stock");item.qty++;}
- else cart.push({id,qty:1});
- persistCart();renderCart();toast("Added to cart");
+function deleteClient(id){let c=db.clients.find(x=>x.id===id);if(!c||!confirm('Delete this client and all their history?'))return;db.clients=db.clients.filter(x=>x.id!==id);db.payments=db.payments.filter(x=>x.clientId!==id);db.attendance=db.attendance.filter(x=>x.clientId!==id);save()}
+function addPayment(e){e.preventDefault();let id=$('payClient').value,amount=Number($('payAmount').value);if(!id)return alert('Register a client first.');let p={id:String(Date.now()),clientId:id,receipt:'WSF-R-'+Date.now(),date:$('payDate').value,amount,method:$('payMethod').value};db.payments.push(p);save();e.target.reset();$('payDate').value=today();alert('Payment saved.')}
+function addAttendance(e){e.preventDefault();if(!$('attClient').value)return alert('Register a client first.');db.attendance.push({id:String(Date.now()),clientId:$('attClient').value,date:$('attDate').value,status:$('attStatus').value});save();$('attDate').value=today();alert('Attendance saved.')}
+function receipt(id){let p=db.payments.find(x=>x.id===id),c=db.clients.find(x=>x.id===p.clientId),w=window.open('','_blank');if(!w)return alert('Allow pop-ups to print receipt.');w.document.write(`<title>Receipt</title><h1>WASIF SHAH FITNESS</h1><h2>Payment Receipt</h2><p>Receipt: ${safe(p.receipt)}</p><p>Client: ${safe(c?.name)}</p><p>R.N: ${safe(c?.rn)}</p><p>Date: ${safe(p.date)}</p><h2>${money(p.amount)}</h2><p>Method: ${safe(p.method)}</p>`);w.document.close();w.print()}
+function viewAdmin(id){let c=db.clients.find(x=>x.id===id);if(!c)return;renderProfile(c);let w=window.open('','_blank');if(!w)return alert('Allow pop-ups to view profile.');w.document.write('<title>Client Profile</title>'+ $('profileContent').innerHTML);w.document.close()}
+function renderProfile(c){
+ let pays=db.payments.filter(p=>p.clientId===c.id),atts=db.attendance.filter(a=>a.clientId===c.id),days=status(c)==='Expired'?0:Math.max(0,Math.ceil((new Date(c.endDate+'T23:59:59')-new Date())/86400000));
+ $('profileContent').innerHTML=`<div class="card"><div class="profilehead">${c.photo?`<img class="avatar" src="${c.photo}">`:'<div class="avatar"></div>'}<div><h2>${safe(c.name)}</h2><p class="muted">${safe(c.rn)} · ${safe(c.phone)}</p><span class="pill">${status(c)}</span></div></div><hr><div class="formgrid">
+ <p><b>Registration Date</b><br>${safe(c.regDate)}</p><p><b>Plan</b><br>${safe(c.plan)}</p><p><b>Start Date</b><br>${safe(c.startDate)}</p><p><b>Expiry Date</b><br>${safe(c.endDate)}</p><p><b>Remaining Days</b><br>${days}</p><p><b>Fitness Goal</b><br>${safe(c.goal)}</p><p><b>Age / Gender</b><br>${safe(c.age||'—')} / ${safe(c.gender||'—')}</p><p><b>Height / Weight</b><br>${safe(c.height||'—')} cm / ${safe(c.weight||'—')} kg</p><p><b>Total Fee</b><br>${money(c.fee)}</p><p><b>Paid</b><br>${money(paid(c))}</p><p><b>Outstanding</b><br>${money(Math.max(0,c.fee-paid(c)))}</p></div>
+ <h3>Payment History</h3><table><tr><th>Receipt</th><th>Date</th><th>Amount</th><th>Method</th></tr>${pays.map(p=>`<tr><td>${safe(p.receipt)}</td><td>${safe(p.date)}</td><td>${money(p.amount)}</td><td>${safe(p.method)}</td></tr>`).join('')||'<tr><td colspan="4">No payments</td></tr>'}</table>
+ <h3>Attendance History</h3><table><tr><th>Date</th><th>Status</th></tr>${atts.map(a=>`<tr><td>${safe(a.date)}</td><td>${safe(a.status)}</td></tr>`).join('')||'<tr><td colspan="2">No attendance records</td></tr>'}</table></div>`
 }
-
-/* CART */
-function openCart(){$("cartDrawer").classList.add("open");renderCart();}
-function closeCart(){$("cartDrawer").classList.remove("open");}
-function cartSubtotal(){return cart.reduce((s,i)=>{const p=data.products.find(x=>x.id===i.id);return s+(p?p.price*i.qty:0)},0);}
-function changeQty(id,delta){
- const item=cart.find(x=>x.id===id),p=data.products.find(x=>x.id===id);
- if(!item)return;
- item.qty+=delta;
- if(item.qty<=0)cart=cart.filter(x=>x.id!==id);
- if(p&&item.qty>p.stock){item.qty=p.stock;toast("Available stock limit");}
- persistCart();renderCart();
-}
-function renderCart(){
- $("cartCount").textContent=cart.reduce((s,i)=>s+i.qty,0);
- $("cartItems").innerHTML=cart.length?cart.map(i=>{
-  const p=data.products.find(x=>x.id===i.id);if(!p)return "";
-  return `<div class="panel2 rounded-xl p-3 flex gap-3 items-center">
-   <img src="${safe(p.image)}" class="w-14 h-14 rounded-lg object-cover" onerror="this.src='https://placehold.co/100'">
-   <div class="flex-1 min-w-0"><div class="font-bold text-sm">${safe(p.name)}</div><div class="gold text-sm">${money(p.price)}</div>
-   <div class="flex items-center gap-3 mt-2"><button onclick="changeQty('${p.id}',-1)" class="btn btn-soft !p-1">−</button><span>${i.qty}</span><button onclick="changeQty('${p.id}',1)" class="btn btn-soft !p-1">+</button></div></div>
-   <div class="font-bold text-sm">${money(p.price*i.qty)}</div>
-  </div>`;
- }).join(""):'<div class="text-center muted py-12">Your cart is empty.</div>';
- $("cartSubtotal").textContent=money(cartSubtotal());
- $("cartTotal").textContent=money(cartSubtotal());
- renderIcons();
-}
-function openCheckout(){
- if(!cart.length)return toast("Your cart is empty");
- closeCart();$("checkoutTotal").textContent=money(cartSubtotal());
- $("checkoutModal").classList.add("open");
-}
-function closeCheckout(){$("checkoutModal").classList.remove("open");}
-
-/* CHECKOUT AND RECEIPT */
-function completeOrder(){
- const name=$("customerName").value.trim();
- const phone=$("customerPhone").value.trim();
- const address=$("customerAddress").value.trim();
- if(!name||!phone||!address)return toast("Please complete all customer details");
- for(const i of cart){
-  const p=data.products.find(x=>x.id===i.id);
-  if(!p||p.stock<i.qty)return toast("Insufficient stock for "+(p?p.name:"a product"));
- }
- const order={
-  id:"WGS-"+Date.now().toString().slice(-8),
-  date:new Date().toISOString(),
-  customer:name,phone,address,
-  items:cart.map(i=>{const p=data.products.find(x=>x.id===i.id);return {id:p.id,name:p.name,price:p.price,barcode:p.barcode,qty:i.qty};}),
-  total:cartSubtotal()
- };
- order.items.forEach(i=>{const p=data.products.find(x=>x.id===i.id);p.stock-=i.qty;});
- data.sales.unshift(order);saveData();
- showReceipt(order);
- const lines=order.items.map(i=>`${i.name} | ${i.qty} x ${i.price} = ${i.qty*i.price} PKR`).join("\n");
- const message=`*${data.storeName} - New Order*\nOrder: ${order.id}\nCustomer: ${name}\nPhone: ${phone}\nAddress: ${address}\n\n${lines}\n\n*Total: Rs ${order.total}*\nDate: ${new Date(order.date).toLocaleString()}`;
- cart=[];persistCart();renderCart();closeCheckout();renderAll();
- const url="https://wa.me/"+data.phone+"?text="+encodeURIComponent(message);
- window.open(url,"_blank");
-}
-function showReceipt(order){
- $("receiptOrderId").textContent="Order ID: "+order.id;
- $("receiptDate").textContent=new Date(order.date).toLocaleString();
- $("receiptCustomer").innerHTML=`Customer: ${safe(order.customer)}<br>Phone: ${safe(order.phone)}<br>Address: ${safe(order.address)}`;
- $("receiptLines").innerHTML=order.items.map(i=>`<div class="flex justify-between gap-3 text-sm py-2 border-b"><span>${safe(i.name)} × ${i.qty}<br><small>Barcode: ${safe(i.barcode)}</small></span><b>Rs ${(i.price*i.qty).toLocaleString()}</b></div>`).join("");
- $("receiptTotal").textContent="Rs "+order.total.toLocaleString();
- $("receiptModal").classList.add("open");
-}
-function closeReceipt(){$("receiptModal").classList.remove("open");}
-
-/* BARCODE LOOKUP */
-function openBarcode(){$("barcodeModal").classList.add("open");$("clientBarcodeInput").value="";}
-function closeBarcode(){$("barcodeModal").classList.remove("open");}
-function lookupClientBarcode(){
- const code=$("clientBarcodeInput").value.trim();
- const p=data.products.find(x=>String(x.barcode)===code);
- $("clientBarcodeResult").innerHTML=p?
- `<div class="panel2 rounded-xl p-4"><h3 class="font-bold text-lg">${safe(p.name)}</h3><p class="gold font-extrabold text-2xl mt-2">${money(p.price)}</p><p class="muted text-sm mt-2">Stock: ${p.stock} | ${safe(p.category)}</p><button onclick="addToCart('${p.id}');closeBarcode()" class="btn btn-gold w-full mt-3">Add to Cart</button></div>`:
- '<p class="text-red-400 text-sm">Product not found. Please check the barcode.</p>';
-}
-function lookupAdminBarcode(){
- const code=$("adminBarcodeInput").value.trim();
- const p=data.products.find(x=>String(x.barcode)===code);
- $("barcodeResult").innerHTML=p?
- `<div class="panel2 p-4 rounded-xl"><b>${safe(p.name)}</b><p class="gold mt-1">${money(p.price)}</p><p class="muted text-sm">Stock: ${p.stock}</p><button onclick="editProduct('${p.id}')" class="btn btn-soft mt-3">Edit Product</button></div>`:
- `<div class="text-red-400 text-sm">Product not found. You can add it from Inventory.</div>`;
-}
-
-/* CAMERA BARCODE SCANNER */
-async function startCamera(){
- if(!("BarcodeDetector" in window)){toast("Camera barcode scanning is not supported here. Use manual entry.");return;}
- try{
-  cameraStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:"environment"}});
-  const video=$("barcodeVideo");video.srcObject=cameraStream;video.classList.remove("hidden");$("stopCameraBtn").classList.remove("hidden");
-  const detector=new BarcodeDetector();
-  const scan=async()=>{
-   if(!cameraStream)return;
-   try{
-    const codes=await detector.detect(video);
-    if(codes.length){
-     $("adminBarcodeInput").value=codes[0].rawValue;
-     lookupAdminBarcode();stopCamera();return;
-    }
-   }catch(e){}
-   cameraLoop=requestAnimationFrame(scan);
-  };
-  video.onloadedmetadata=()=>scan();
- }catch(e){toast("Camera permission denied or unavailable");}
-}
-function stopCamera(){
- if(cameraLoop)cancelAnimationFrame(cameraLoop);
- if(cameraStream)cameraStream.getTracks().forEach(t=>t.stop());
- cameraStream=null;
- $("barcodeVideo").classList.add("hidden");$("stopCameraBtn").classList.add("hidden");
-}
-function generateLabel(){
- const name=$("labelName").value.trim(),code=$("labelBarcode").value.trim();
- if(!name||!code)return toast("Enter product name and barcode");
- if(!window.JsBarcode)return toast("Barcode library unavailable");
- $("labelProductName").textContent=name;
- try{JsBarcode("#barcodeSvg",code,{format:"CODE128",displayValue:true,lineColor:"#000",background:"#fff",width:2,height:65});$("barcodeLabel").classList.remove("hidden");}
- catch(e){toast("Invalid barcode value");}
-}
-
-/* PRODUCT CRUD */
-function openProductForm(){
- $("productFormTitle").textContent="Add Product";
- $("editProductId").value="";
- ["pName","pPrice","pCost","pBarcode","pStock","pImage"].forEach(id=>$(id).value="");
- $("pCategory").value="Grocery";$("productModal").classList.add("open");
-}
-function closeProductForm(){$("productModal").classList.remove("open");}
-function editProduct(id){
- const p=data.products.find(x=>x.id===id);if(!p)return;
- $("productFormTitle").textContent="Edit Product";$("editProductId").value=p.id;
- $("pName").value=p.name;$("pPrice").value=p.price;$("pCost").value=p.cost;
- $("pBarcode").value=p.barcode;$("pStock").value=p.stock;$("pCategory").value=p.category;$("pImage").value=p.image||"";
- $("productModal").classList.add("open");
-}
-function saveProduct(){
- const name=$("pName").value.trim(),price=Number($("pPrice").value);
- if(!name||!Number.isFinite(price)||price<0)return toast("Enter a valid product name and price");
- const id=$("editProductId").value;
- const product={
-  id:id||"p"+Date.now(),name,price,cost:Number($("pCost").value)||0,
-  barcode:$("pBarcode").value.trim(),stock:Math.max(0,Number($("pStock").value)||0),
-  category:$("pCategory").value,
-  image:$("pImage").value.trim()||"https://placehold.co/500x350/142a21/d8b56d?text=Wasif+Store"
- };
- const duplicate=data.products.find(x=>x.barcode&&x.barcode===product.barcode&&x.id!==id);
- if(duplicate)return toast("This barcode is already assigned to another product");
- if(id){const index=data.products.findIndex(x=>x.id===id);data.products[index]=product;}
- else data.products.unshift(product);
- saveData();closeProductForm();renderAll();toast("Product saved successfully");
-}
-function deleteProduct(id){
- if(!confirm("Delete this product?"))return;
- data.products=data.products.filter(p=>p.id!==id);
- cart=cart.filter(i=>i.id!==id);persistCart();saveData();renderAll();toast("Product deleted");
-}
-function renderInventory(){
- const q=($("adminSearch").value||"").toLowerCase();
- const list=data.products.filter(p=>p.name.toLowerCase().includes(q)||String(p.barcode).includes(q));
- $("inventoryTable").innerHTML=list.map(p=>`<tr>
- <td><b>${safe(p.name)}</b><div class="muted text-xs">${safe(p.category)}</div></td>
- <td>${safe(p.barcode||"-")}</td><td>${money(p.price)}</td><td>${money(p.cost)}</td>
- <td><span class="${p.stock<=5?'text-red-400':'text-green-400'} font-bold">${p.stock}</span></td>
- <td><div class="flex gap-1"><button onclick="editProduct('${p.id}')" class="btn btn-soft !p-2"><i data-lucide="edit-3" size="15"></i></button><button onclick="deleteProduct('${p.id}')" class="btn btn-soft !p-2 text-red-400"><i data-lucide="trash-2" size="15"></i></button></div></td>
- </tr>`).join("");
- renderIcons();
-}
-
-/* DASHBOARD AND CHART */
-function renderDashboard(){
- $("metricProducts").textContent=data.products.length.toLocaleString();
- $("metricStock").textContent=money(data.products.reduce((s,p)=>s+p.cost*p.stock,0));
- $("metricOut").textContent=data.products.filter(p=>p.stock===0).length;
- const today=new Date().toDateString();
- const todaySales=data.sales.filter(s=>new Date(s.date).toDateString()===today);
- $("metricSales").textContent=money(todaySales.reduce((s,x)=>s+x.total,0));
- const days=[];
- for(let i=6;i>=0;i--){
-  const d=new Date();d.setDate(d.getDate()-i);
-  const total=data.sales.filter(s=>new Date(s.date).toDateString()===d.toDateString()).reduce((s,x)=>s+x.total,0);
-  days.push({label:d.toLocaleDateString("en",{weekday:"short"}),total});
- }
- const max=Math.max(...days.map(x=>x.total),1);
- $("salesChart").innerHTML=days.map(d=>`<div class="flex-1 h-full flex flex-col justify-end items-center gap-2"><div class="text-[9px] muted">${d.total?Math.round(d.total):0}</div><div title="${d.total}" class="w-full rounded-t-md" style="height:${Math.max(5,d.total/max*75)}%;background:linear-gradient(#d8b56d,#16845d)"></div><div class="text-[10px] muted">${d.label}</div></div>`).join("");
- const alerts=data.products.filter(p=>p.stock<=5).slice(0,7);
- $("inventoryAlerts").innerHTML=alerts.length?alerts.map(p=>`<div class="flex justify-between panel2 rounded-lg p-3 text-sm"><span>${safe(p.name)}</span><b class="${p.stock===0?'text-red-400':'gold'}">${p.stock} left</b></div>`).join(""):'<p class="muted text-sm">No stock alerts. Great work!</p>';
-}
-
-/* SALES HISTORY */
-function renderSales(){
- $("salesTable").innerHTML=data.sales.length?data.sales.map(s=>`<tr>
- <td><b>${safe(s.id)}</b></td><td>${safe(s.customer)}</td>
- <td>${new Date(s.date).toLocaleDateString()}</td><td>${money(s.total)}</td>
- <td><button onclick="showReceipt(${JSON.stringify(s).replace(/"/g,'&quot;')})" class="btn btn-soft !p-2 text-xs">Receipt</button></td>
- </tr>`).join(""):'<tr><td colspan="5" class="text-center muted">No sales recorded yet.</td></tr>';
-}
-
-/* SETTINGS */
-function saveStoreSettings(){
- data.storeName=$("storeName").value.trim()||"Wasif General Store";
- data.phone=$("storePhone").value.replace(/\D/g,"")||"923462916891";
- saveData();toast("Store settings saved");
-}
-function changePassword(){
- if($("oldPassword").value!==adminPassword)return toast("Current password is incorrect");
- const n=$("newPassword").value,c=$("confirmPassword").value;
- if(n.length<6)return toast("New password must be at least 6 characters");
- if(n!==c)return toast("Passwords do not match");
- adminPassword=n;localStorage.setItem("wgs_password",n);
- ["oldPassword","newPassword","confirmPassword"].forEach(id=>$(id).value="");
- toast("Admin password updated");
-}
-
-/* IMPORT / EXPORT */
-function downloadFile(filename,content,type){
- const blob=new Blob([content],{type}),url=URL.createObjectURL(blob);
- const a=document.createElement("a");a.href=url;a.download=filename;a.click();URL.revokeObjectURL(url);
-}
-function exportJSON(){downloadFile("wasif-inventory.json",JSON.stringify(data.products,null,2),"application/json");}
-function exportCSV(){
- const rows=[["Name","Price","Cost","Stock","Category","Barcode","Image"],...data.products.map(p=>[p.name,p.price,p.cost,p.stock,p.category,p.barcode,p.image])];
- downloadFile("wasif-inventory.csv",rows.map(r=>r.map(v=>'"'+String(v??"").replace(/"/g,'""')+'"').join(",")).join("\n"),"text/csv");
-}
-function importJSON(event){
- const file=event.target.files[0];if(!file)return;
- const reader=new FileReader();
- reader.onload=()=>{
-  try{
-   const parsed=JSON.parse(reader.result);
-   const products=Array.isArray(parsed)?parsed:parsed.products;
-   if(!Array.isArray(products))throw Error();
-   if(!confirm("Replace current inventory with imported products?"))return;
-   data.products=products.map((p,i)=>({...p,id:p.id||"import"+i,price:Number(p.price)||0,cost:Number(p.cost)||0,stock:Number(p.stock)||0}));
-   saveData();renderAll();toast("Inventory imported");
-  }catch(e){toast("Invalid JSON inventory file");}
- };
- reader.readAsText(file);event.target.value="";
-}
-function exportSales(){downloadFile("wasif-sales.json",JSON.stringify(data.sales,null,2),"application/json");}
-function backupData(){downloadFile("wasif-store-backup.json",JSON.stringify(data,null,2),"application/json");}
-function restoreData(event){
- const file=event.target.files[0];if(!file)return;
- const reader=new FileReader();
- reader.onload=()=>{
-  try{
-   const backup=JSON.parse(reader.result);
-   if(!Array.isArray(backup.products)||!Array.isArray(backup.sales))throw Error();
-   if(!confirm("Restore this backup? Current data will be replaced."))return;
-   data=backup;saveData();renderAll();toast("Backup restored");
-  }catch(e){toast("Invalid backup file");}
- };
- reader.readAsText(file);event.target.value="";
-}
-function resetInventory(){
- if(!confirm("Are you sure? Your current inventory will be replaced by sample products."))return;
- data.products=sampleProducts.map(p=>({...p}));saveData();renderAll();toast("Sample inventory restored");
-}
-
-/* INITIALIZE */
-$("storeName").value=data.storeName||"Wasif General Store";
-$("storePhone").value=data.phone||"923462916891";
-$("year").textContent=new Date().getFullYear();
-renderAll();
-setMode("client");
+function clientLogin(){let rn=$('portalRn').value.trim().toUpperCase(),pin=$('portalPin').value,c=db.clients.find(x=>x.rn.toUpperCase()===rn&&x.pin===pin);if(!c){$('portalError').textContent='Incorrect Registration Number or PIN.';return}hideAll();$('clientProfile').classList.remove('hidden');renderProfile(c)}
+function portalLogout(){$('portalPin').value='';showClientLogin()}
+function downloadBackup(){let a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(db,null,2)],{type:'application/json'}));a.href=u;a.download='wasif-fitness-backup-'+today()+'.json';a.click();URL.revokeObjectURL(u)}
+function restoreBackup(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!Array.isArray(x.clients)||!Array.isArray(x.payments)||!Array.isArray(x.attendance))throw Error();if(!confirm('Replace current data with this backup?'))return;db=x;save();alert('Backup restored.')}catch(err){alert('Invalid backup file.')}};r.readAsText(f);e.target.value=''}
+function exportCSV(){let rows=[['RN','Name','Phone','Registration','Plan','Start','Expiry','Fee','Paid','Balance'],...db.clients.map(c=>[c.rn,c.name,c.phone,c.regDate,c.plan,c.startDate,c.endDate,c.fee,paid(c),Math.max(0,c.fee-paid(c))])];let csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\n'),a=document.createElement('a'),u=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.href=u;a.download='wsf-clients.csv';a.click();URL.revokeObjectURL(u)}
+function changeAdminPin(){let p=$('newAdminPin').value;if(!/^\d{4,12}$/.test(p))return alert('PIN must have 4–12 digits.');db.adminPin=p;save();$('newAdminPin').value='';alert('Admin PIN updated.')}
+function clearAll(){if(!confirm('Delete all records from this browser?'))return;localStorage.removeItem(KEY);location.reload()}
+init();
 </script>
 </body>
 </html>
